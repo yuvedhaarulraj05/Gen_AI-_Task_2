@@ -1,0 +1,93 @@
+{
+  "name": "Yuvedha A",
+  "contact": {
+    "location": "Coimbatore, Tamil Nadu",
+    "phone": "8807477934",
+    "email": "yuvedhaarulraj@gmail.com",
+    "links": {
+      "gmail": "mailto:yuvedhaarulraj@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME",
+      "github": "https://github.com/REPLACE_WITH_GITHUB_USERNAME"
+    }
+  },
+  "professional_summary": "B.E. Computer Science and Engineering (AI & ML) student (fresher) with a CGPA of 8.92 and a strong interest in artificial intelligence, machine learning and web development. Skilled in Python, Java, C++, React.js and MongoDB, with academic web projects built using HTML, CSS, JavaScript and the Leaflet API. Winner of the AlgoRush Hackathon and team lead for a machine learning project, with a collaborative approach to problem-solving.",
+  "education": [
+    {
+      "degree": "B.E. – Computer Science and Engineering (AI & ML)",
+      "institution": "Kathir College of Engineering",
+      "duration": "2024–2028 (Pursuing)",
+      "score": "CGPA: 8.92"
+    },
+    {
+      "degree": "HSC – Higher Secondary Certificate (Class XII)",
+      "institution": "Migros Kids Matriculation Higher Secondary School",
+      "score": "80%"
+    },
+    {
+      "degree": "SSLC – Secondary School Leaving Certificate (Class X)",
+      "institution": "Migros Kids Matriculation Higher Secondary School",
+      "score": "75%"
+    }
+  ],
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "web_development": [
+      "React.js",
+      "MongoDB",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "libraries_and_apis": [
+      "Leaflet API"
+    ],
+    "tools": [
+      "Git & GitHub"
+    ],
+    "areas_of_interest": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "UI/UX"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Fuel / EV Station Finder",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Leaflet API"
+      ],
+      "description": "Developed a web-based application that helps users locate fuel stations and electric vehicle charging stations, using HTML, CSS, JavaScript and the Leaflet API for maps."
+    },
+    {
+      "title": "Quiz Generator",
+      "technologies": [
+        "HTML",
+        "UI/UX"
+      ],
+      "description": "Built a quiz-generation project with a focus on UI/UX, delivering a simple and user-friendly quiz interface."
+    }
+  ],
+  "internship": [
+    {
+      "organization": "InternPe",
+      "duration": "4 weeks"
+    }
+  ],
+  "hackathons_and_leadership": [
+    "Winner – AlgoRush Hackathon",
+    "Machine Learning Project Team Lead"
+  ],
+  "certifications_and_training": {
+    "workshops": [
+      "Generative AI",
+      "Robotics"
+    ]
+  }
+}
